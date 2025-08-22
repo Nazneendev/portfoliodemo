@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+}
+@theme {
+  --color-textC: #5E3BEE; 
+  --color-paragraph:#121212B2;
+}
